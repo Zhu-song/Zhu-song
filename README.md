@@ -10,43 +10,43 @@
 
 ## My Latest Trending Repos 👇
 
-### [TalonEngineerSlash/Itoolab-Unlockgo-Android-PayPack150-v1](https://github.com/TalonEngineerSlash/Itoolab-Unlockgo-Android-PayPack150-v1)
+### [chunkbuffer/gemma-3-local-ai-win64](https://github.com/chunkbuffer/gemma-3-local-ai-win64)
 
-🗓 **2026-11-28** ｜ ⭐️ **9 stars** ｜ 🗂 **未知**
+🗓 **2026-11-29** ｜ ⭐️ **793 stars** ｜ 🗂 **Python**
 
-iToolab UnlockGo Android — iToolab UnlockGo Android — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.
-
----
-
-### [ForceLieutenantFly/Roblox-PC-Emulator-Boost-2026](https://github.com/ForceLieutenantFly/Roblox-PC-Emulator-Boost-2026)
-
-🗓 **2026-11-28** ｜ ⭐️ **9 stars** ｜ 🗂 **未知**
-
-Roblox PC Emulator Boost — Roblox PC Emulator Boost — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.
+Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3).
 
 ---
 
-### [OverlordThrive/Roblox-Trade-Value-Calculator-2026](https://github.com/OverlordThrive/Roblox-Trade-Value-Calculator-2026)
+### [sparktart87/localsend-pro](https://github.com/sparktart87/localsend-pro)
 
-🗓 **2026-11-28** ｜ ⭐️ **9 stars** ｜ 🗂 **未知**
+🗓 **2026-11-29** ｜ ⭐️ **727 stars** ｜ 🗂 **Python**
 
-Roblox Trade Value Calculator — Roblox Trade Value Calculator — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.
-
----
-
-### [ExteriorBreakerMill/Roblox-Terrain-Editor-Pack-2026](https://github.com/ExteriorBreakerMill/Roblox-Terrain-Editor-Pack-2026)
-
-🗓 **2026-11-28** ｜ ⭐️ **8 stars** ｜ 🗂 **未知**
-
-Roblox Terrain Editor Pack — Roblox Terrain Editor Pack — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.
+LocalSend — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.0.6).
 
 ---
 
-### [Spiritdadawn/Roblox-PlaceId-Converter-RB200](https://github.com/Spiritdadawn/Roblox-PlaceId-Converter-RB200)
+### [statorwander4815/reaper-daw](https://github.com/statorwander4815/reaper-daw)
 
-🗓 **2026-11-28** ｜ ⭐️ **8 stars** ｜ 🗂 **未知**
+🗓 **2026-11-29** ｜ ⭐️ **714 stars** ｜ 🗂 **Python**
 
-Roblox PlaceId Converter — Roblox PlaceId Converter — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.
+Reaper — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v1.9.3).
+
+---
+
+### [mays69426/oobabooga-webui](https://github.com/mays69426/oobabooga-webui)
+
+🗓 **2026-11-29** ｜ ⭐️ **663 stars** ｜ 🗂 **Python**
+
+Oobabooga — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.4).
+
+---
+
+### [fuseairflow57/codex-executor](https://github.com/fuseairflow57/codex-executor)
+
+🗓 **2026-11-29** ｜ ⭐️ **496 stars** ｜ 🗂 **Lua**
+
+Codex — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v2.8.1).
 
 ---
 
