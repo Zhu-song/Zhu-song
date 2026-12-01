@@ -10,43 +10,43 @@
 
 ## My Latest Trending Repos 👇
 
-### [chunkbuffer/gemma-3-local-ai-win64](https://github.com/chunkbuffer/gemma-3-local-ai-win64)
+### [fx-shyla/ProjectGTAC](https://github.com/fx-shyla/ProjectGTAC)
 
-🗓 **2026-11-29** ｜ ⭐️ **793 stars** ｜ 🗂 **Python**
+🗓 **2026-11-30** ｜ ⭐️ **388 stars** ｜ 🗂 **未知**
 
-Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3).
-
----
-
-### [sparktart87/localsend-pro](https://github.com/sparktart87/localsend-pro)
-
-🗓 **2026-11-29** ｜ ⭐️ **727 stars** ｜ 🗂 **Python**
-
-LocalSend — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.0.6).
+The most advanced GTA VI PC Port
 
 ---
 
-### [statorwander4815/reaper-daw](https://github.com/statorwander4815/reaper-daw)
+### [theNetworkChuck/the-burrow](https://github.com/theNetworkChuck/the-burrow)
 
-🗓 **2026-11-29** ｜ ⭐️ **714 stars** ｜ 🗂 **Python**
+🗓 **2026-11-30** ｜ ⭐️ **73 stars** ｜ 🗂 **TypeScript**
 
-Reaper — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v1.9.3).
-
----
-
-### [mays69426/oobabooga-webui](https://github.com/mays69426/oobabooga-webui)
-
-🗓 **2026-11-29** ｜ ⭐️ **663 stars** ｜ 🗂 **Python**
-
-Oobabooga — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.4).
+A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.
 
 ---
 
-### [fuseairflow57/codex-executor](https://github.com/fuseairflow57/codex-executor)
+### [DriverRegister/Best-RobRun-Cheat](https://github.com/DriverRegister/Best-RobRun-Cheat)
 
-🗓 **2026-11-29** ｜ ⭐️ **496 stars** ｜ 🗂 **Lua**
+🗓 **2026-11-30** ｜ ⭐️ **57 stars** ｜ 🗂 **未知**
 
-Codex — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v2.8.1).
+RobRun Tools Tutorial: Getting Started with Rob Run Tool
+
+---
+
+### [alicecodezoomer/Rob-Run-Cheats-2026-Mod-Menu](https://github.com/alicecodezoomer/Rob-Run-Cheats-2026-Mod-Menu)
+
+🗓 **2026-11-30** ｜ ⭐️ **52 stars** ｜ 🗂 **未知**
+
+The Newest Rob Run Mod Menu 2026. Too many features
+
+---
+
+### [JohnyLarper/Rob-Run-Cheats-2026](https://github.com/JohnyLarper/Rob-Run-Cheats-2026)
+
+🗓 **2026-11-30** ｜ ⭐️ **46 stars** ｜ 🗂 **未知**
+
+The Latest Rob Run Cheat 2026 (UNDETECTED BYPASS)
 
 ---
 
