@@ -10,43 +10,43 @@
 
 ## My Latest Trending Repos 👇
 
-### [fx-shyla/ProjectGTAC](https://github.com/fx-shyla/ProjectGTAC)
+### [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)
 
-🗓 **2026-11-30** ｜ ⭐️ **388 stars** ｜ 🗂 **未知**
+🗓 **2026-12-01** ｜ ⭐️ **511 stars** ｜ 🗂 **C++**
 
-The most advanced GTA VI PC Port
-
----
-
-### [theNetworkChuck/the-burrow](https://github.com/theNetworkChuck/the-burrow)
-
-🗓 **2026-11-30** ｜ ⭐️ **73 stars** ｜ 🗂 **TypeScript**
-
-A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.
+Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.
 
 ---
 
-### [DriverRegister/Best-RobRun-Cheat](https://github.com/DriverRegister/Best-RobRun-Cheat)
+### [matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow)
 
-🗓 **2026-11-30** ｜ ⭐️ **57 stars** ｜ 🗂 **未知**
+🗓 **2026-12-01** ｜ ⭐️ **185 stars** ｜ 🗂 **JavaScript**
 
-RobRun Tools Tutorial: Getting Started with Rob Run Tool
-
----
-
-### [alicecodezoomer/Rob-Run-Cheats-2026-Mod-Menu](https://github.com/alicecodezoomer/Rob-Run-Cheats-2026-Mod-Menu)
-
-🗓 **2026-11-30** ｜ ⭐️ **52 stars** ｜ 🗂 **未知**
-
-The Newest Rob Run Mod Menu 2026. Too many features
+🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.
 
 ---
 
-### [JohnyLarper/Rob-Run-Cheats-2026](https://github.com/JohnyLarper/Rob-Run-Cheats-2026)
+### [GTA-VI-Download/.github](https://github.com/GTA-VI-Download/.github)
 
-🗓 **2026-11-30** ｜ ⭐️ **46 stars** ｜ 🗂 **未知**
+🗓 **2026-12-01** ｜ ⭐️ **151 stars** ｜ 🗂 **未知**
 
-The Latest Rob Run Cheat 2026 (UNDETECTED BYPASS)
+Grand Theft Auto VI is the next major entry in Rockstar Games' iconic open-world action-adventure series.
+
+---
+
+### [oliverbhull/silent-dictation](https://github.com/oliverbhull/silent-dictation)
+
+🗓 **2026-12-01** ｜ ⭐️ **136 stars** ｜ 🗂 **Swift**
+
+暂无描述
+
+---
+
+### [zxfsadly/chinese-writing-skills](https://github.com/zxfsadly/chinese-writing-skills)
+
+🗓 **2026-12-01** ｜ ⭐️ **115 stars** ｜ 🗂 **Python**
+
+通用中文写作去模板技巧：自然叙事、对白、删冗、改写示例与本地文本检查。
 
 ---
 
