@@ -8,7 +8,7 @@
 
 <br>
 
-## My Latest Trending Repos 👇
+## My latest focus on Repos 👇
 
 ### [MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4)
 
